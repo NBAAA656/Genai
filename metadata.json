@@ -1,0 +1,7 @@
+{
+  "name": "Magic Storybook AI",
+  "description": "An enchanted digital book for kids that creates unique stories with AI-generated illustrations, reads them aloud, and features a friendly AI buddy for real-time voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
